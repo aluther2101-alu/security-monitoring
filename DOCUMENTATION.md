@@ -1,6 +1,6 @@
 # System Security & Network Monitoring Documentation
-**Version:** 1.0.0
-**Date:** 2026-12-24
+**Version:** 1.1.0
+**Date:** 2026-12-26
 
 ## Overview
 This system provides automated daily security audits and hourly network traffic analysis for a Linux server (OpenMediaVault). It identifies system vulnerabilities and monitors for unusual network activity, reporting results via both a local chat agent and email.
